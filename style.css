@@ -188,9 +188,3 @@ footer { text-align: center; padding: 1.5rem; font-size: .9rem; color: var(--mut
 }
 .contact p, .gal-info p, footer p { text-align: center; }
 
-/* SIDE-BY-SIDE FIGURES */
-.figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.8rem 0; align-items: start; }
-.figure-pair .figure { margin: 0; }
-@media (max-width: 600px) {
-  .figure-pair { grid-template-columns: 1fr; }
-}
